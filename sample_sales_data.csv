@@ -1,0 +1,73 @@
+date,customer,channel,product,category,sku,quantity,revenue,target,salesperson
+2024-01-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1200,12000000,12600000,Sales Team
+2024-01-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,1440,14400000,15120000,Sales Team
+2024-01-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,1680,16800000,17640000,Sales Team
+2024-02-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1309,13091000,13745550,Sales Team
+2024-02-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,1570,15709200,16494660,Sales Team
+2024-02-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,1832,18327400,19243770,Sales Team
+2024-03-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1401,14019823,14720814,Sales Team
+2024-03-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,1682,16823787,17664977,Sales Team
+2024-03-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,1962,19627752,20609139,Sales Team
+2024-04-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1461,14616000,15346800,Sales Team
+2024-04-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,1753,17539200,18416160,Sales Team
+2024-04-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,2046,20462400,21485520,Sales Team
+2024-05-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1479,14792569,15532197,Sales Team
+2024-05-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,1775,17751083,18638637,Sales Team
+2024-05-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,2070,20709596,21745076,Sales Team
+2024-06-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1457,14575000,15303750,Sales Team
+2024-06-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,1749,17490000,18364500,Sales Team
+2024-06-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,2040,20405000,21425250,Sales Team
+2024-07-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1410,14100000,14805000,Sales Team
+2024-07-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,1692,16920000,17766000,Sales Team
+2024-07-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,1974,19740000,20727000,Sales Team
+2024-08-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1358,13583000,14262150,Sales Team
+2024-08-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,1629,16299600,17114580,Sales Team
+2024-08-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,1901,19016200,19967010,Sales Team
+2024-09-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1326,13261939,13925036,Sales Team
+2024-09-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,1591,15914327,16710043,Sales Team
+2024-09-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,1856,18566714,19495050,Sales Team
+2024-10-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1333,13332000,13998600,Sales Team
+2024-10-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,1599,15998400,16798320,Sales Team
+2024-10-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,1866,18664800,19598040,Sales Team
+2024-11-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1388,13889193,14583652,Sales Team
+2024-11-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,1666,16667031,17500383,Sales Team
+2024-11-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,1944,19444870,20417113,Sales Team
+2024-12-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1489,14899000,15643950,Sales Team
+2024-12-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,1787,17878800,18772740,Sales Team
+2024-12-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,2085,20858600,21901530,Sales Team
+2025-01-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1620,16200000,17010000,Sales Team
+2025-01-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,1944,19440000,20412000,Sales Team
+2025-01-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,2268,22680000,23814000,Sales Team
+2025-02-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1754,17543000,18420150,Sales Team
+2025-02-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,2105,21051600,22104180,Sales Team
+2025-02-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,2456,24560200,25788210,Sales Team
+2025-03-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1865,18656300,19589114,Sales Team
+2025-03-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,2238,22387559,23506937,Sales Team
+2025-03-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,2611,26118819,27424760,Sales Team
+2025-04-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1932,19320000,20286000,Sales Team
+2025-04-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,2318,23184000,24343200,Sales Team
+2025-04-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,2704,27048000,28400400,Sales Team
+2025-05-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1942,19429046,20400498,Sales Team
+2025-05-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,2331,23314855,24480598,Sales Team
+2025-05-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,2720,27200664,28560697,Sales Team
+2025-06-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1902,19027000,19978350,Sales Team
+2025-06-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,2283,22832400,23974020,Sales Team
+2025-06-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,2663,26637800,27969690,Sales Team
+2025-07-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1830,18300000,19215000,Sales Team
+2025-07-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,2196,21960000,23058000,Sales Team
+2025-07-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,2562,25620000,26901000,Sales Team
+2025-08-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1753,17531000,18407550,Sales Team
+2025-08-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,2103,21037200,22089060,Sales Team
+2025-08-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,2454,24543400,25770570,Sales Team
+2025-09-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1702,17025462,17876735,Sales Team
+2025-09-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,2043,20430554,21452082,Sales Team
+2025-09-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,2383,23835647,25027429,Sales Team
+2025-10-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1702,17028000,17879400,Sales Team
+2025-10-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,2043,20433600,21455280,Sales Team
+2025-10-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,2383,23839200,25031160,Sales Team
+2025-11-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1765,17652716,18535352,Sales Team
+2025-11-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,2118,21183259,22242422,Sales Team
+2025-11-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,2471,24713802,25949492,Sales Team
+2025-12-01,Customer A,Modern Trade,Milkis Original,Beverage,MK250,1884,18847000,19789350,Sales Team
+2025-12-01,Customer B,General Trade,Pepero Almond,Biscuit,PPAL,2261,22616400,23747220,Sales Team
+2025-12-01,Customer C,Horeca,Choco Mochi,Confectionery,CM01,2638,26385800,27705090,Sales Team
